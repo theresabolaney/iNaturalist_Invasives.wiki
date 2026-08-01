@@ -1,6 +1,8 @@
 # Invasive Plants Association of Wisconsin
 https://ipawi.org
 
+[Wikipedia: List of invasive plant species in Wisconsin](https://en.wikipedia.org/wiki/List_of_invasive_plant_species_in_Wisconsin) cites “Working List of Invasive Plants of Wisconsin” from IPAW, but the link is dead: https://ipaw.org/the-problem/new-threats/
+
 `TODO`
 
 # Madison Resources
