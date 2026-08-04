@@ -9,3 +9,5 @@
 [iNaturalist v2 API Reference](https://api.inaturalist.org/v2/docs/)
 <br>
 [Best Practices](https://www.inaturalist.org/pages/api+recommended+practices)
+<br>
+[iNat Forum}(https://forum.inaturalist.org/)
