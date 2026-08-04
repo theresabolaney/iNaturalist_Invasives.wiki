@@ -9,5 +9,8 @@
 [iNaturalist v2 API Reference](https://api.inaturalist.org/v2/docs/)
 <br>
 [Best Practices](https://www.inaturalist.org/pages/api+recommended+practices)
-<br>
+
+# iNat Forum
 [iNat Forum](https://forum.inaturalist.org/)
+<br>
+[How to use iNaturalist's search URLs](https://forum.inaturalist.org/t/how-to-use-inaturalists-search-urls-wiki-part-1-of-2/63) -- Scroll down to "Search by taxon status (introduced, native, threatened)" for extra-pertinent information!
