@@ -10,4 +10,4 @@
 <br>
 [Best Practices](https://www.inaturalist.org/pages/api+recommended+practices)
 <br>
-[iNat Forum}(https://forum.inaturalist.org/)
+[iNat Forum](https://forum.inaturalist.org/)
