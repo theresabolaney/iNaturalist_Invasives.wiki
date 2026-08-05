@@ -11,6 +11,8 @@
 [Best Practices](https://www.inaturalist.org/pages/api+recommended+practices)
 <br>
 [Sample request for non-natives observed on 8/4/2026 in Southeastern Wisconsin Savanna](https://api.inaturalist.org/v2/observations?on=2026-08-04&place_id=145359&native=false)
+<br>
+[Sample request for my observation](https://api.inaturalist.org/v2/observations/0e85d647-c061-48d0-ab20-071065007f2c?fields=all)
 
 # iNat Forum
 [iNat Forum](https://forum.inaturalist.org/)
