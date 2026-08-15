@@ -1,3 +1,7 @@
+# Additional Thoughts
+In the below stuff I think I'm guilty of making the API match the data sources too closely. I think as a developer calling `GET /plants` I don't care whether the data comes from iNaturalist or the DNR, I just want all the info for one species in one API call — so for example the `Plant` object should include both `dnr_url` and `inaturalist_url` and the `dnr_url` can be blank if it's not on their list.
+
+# First Thoughts
 ## Ideas
 Here are some ideas for resources we could start with:
 
