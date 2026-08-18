@@ -15,6 +15,8 @@
 [Sample request for my observation](https://api.inaturalist.org/v2/observations/0e85d647-c061-48d0-ab20-071065007f2c?fields=all)
 <br>
 [Zebra Mussel observation -- Restricted by DNR](https://www.inaturalist.org/observations/361067042)
+<br>
+[Sample request for Zebra Mussel observation](https://api.inaturalist.org/v2/observations/42fd4c9b-6468-4ea1-aa5a-fa0f419883a9?fields=all)
 
 # iNat Forum
 [iNat Forum](https://forum.inaturalist.org/)
